@@ -1,0 +1,8 @@
+{
+  "appId": "com.mergifystudios.rowonce",
+  "appName": "RowOnce",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
