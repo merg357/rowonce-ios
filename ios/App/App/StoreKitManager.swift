@@ -10,7 +10,7 @@ import StoreKit
 /// unavailable. Every entry point is guarded — billing can never crash the
 /// app, and any failure degrades to the honest "unavailable" state.
 final class StoreKitManager {
-    static let productIDs = ["pro_unlock"]
+    static let productIDs = ["rowonce_pro_unlock"]
 
     var onState: ((String) -> Void)?
     var onToast: ((String) -> Void)?
